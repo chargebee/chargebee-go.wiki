@@ -2,6 +2,10 @@
 
 Since the chargebee-go SDK v4 is a complete rewrite, it fundamentally changes the way the SDK is used. Below are the breaking changes with specific examples of how to perform certain operations before (v3) and after (v4) migrating to the new version.
 
+## Minimum required Go version
+
+Because of the use of generics and the `slices` package, only Go versions >= 1.21 are now supported.
+
 ## Breaking Changes
 
 ### Importing required packages
